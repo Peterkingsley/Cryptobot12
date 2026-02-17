@@ -1,0 +1,15 @@
+python-telegram-bot
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+redis
+pydantic-settings
+python-dotenv
+httpx
+mplfinance
+matplotlib
+pandas
+pandas-ta
+websockets
+asyncpg
